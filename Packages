@@ -1,3 +1,19 @@
+Package: com.gpt.hideupdate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: hideupdate
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.gpt.hideupdate_1.0.0_iphoneos-arm64.deb
+Size: 4144
+MD5sum: e6cc9acd3ab61b8bce1ee5760a1d183e
+SHA1: d0a1992e59329bd8116e6297eb589f06f6bb54a5
+SHA256: 843f33e3573018bab5b4b489eb9af28a4cbdbca97a6036382b5a6d5727f2f533
+Section: Tweaks
+Description: 去掉ChatGPT每次打开都让更新系统的弹窗
+Author: hideupdate
+Name: ChatGPT 隐藏更新提示
+
 Package: com.homegesture
 Version: 1
 Architecture: iphoneos-arm64
