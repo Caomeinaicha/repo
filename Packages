@@ -61,92 +61,6 @@ Author: lclrc(SquidForce)
 Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 Name: Hammer It
 
-Package: com.lenglengyu.fakepicture
-Version: 1.8.8
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 11314
-Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), com.yourepo.lly.crack-rootless (>= 3.2.8)
-Filename: debs/com.lenglengyu.fakepicture-rootless188.deb
-Size: 3088300
-MD5sum: 5033be50f3318b0b1f123b718f8ff06c
-SHA1: f4a117b0fda2fd2017b795cbd43bfcb4c19afe81
-SHA256: 44193c299bb2d6edd2da67e878e4a6ea510456f81b743daf65bef7fd5740ec7b
-Section: Fugu15
-Description: Fake Picture is used for fake picture taking when Apps ask to take a picture from iPhone camera
-    Fake Picture is used for fake picture taking when Apps ask to take a picture from iPhone camera. So the app will get a replaced image which you set. It's a good way to protect your privacy. 虚拟拍照，能够替换应用请求摄像头拍照的图片，让应用得到任意你设置的照片。它是一个魔法相机，实现模拟照相机功能，从而保护你的个人相片隐私。
-Tag: purpose::extension, compatible::ios11, compatible::ios12, compatible::ios13
-Author: Joe Bruce <joebruce1122@hotmail.com>
-Dev: joebruce
-Name: FakePicture(拍照替换)破解版
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/rlpzthsileo
-Sponsor: thebigboss.org <http://thebigboss.org>
-
-Package: com.lenglengyu.fakepicture
-Version: 333
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 11314
-Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), com.yourepo.lly.crack-rootless (>= 3.2.8)
-Filename: debs/com.lenglengyu.fakepicture_333_iphoneos-arm64.deb
-Size: 2434340
-MD5sum: 244ac68bf056ac0f82caa42d3e7c7fcd
-SHA1: 945fd137e957a2058c32a34cf0f4c1a64f7257e2
-SHA256: 8502daf3b71b3d6b1c48634a33c020edd6290bf46fe2e8b004f447a8d02320d1
-Section: Fugu15
-Description: Fake Picture is used for fake picture taking when Apps ask to take a picture from iPhone camera
-    Fake Picture is used for fake picture taking when Apps ask to take a picture from iPhone camera. So the app will get a replaced image which you set. It's a good way to protect your privacy. 虚拟拍照，能够替换应用请求摄像头拍照的图片，让应用得到任意你设置的照片。它是一个魔法相机，实现模拟照相机功能，从而保护你的个人相片隐私。
-Tag: purpose::extension, compatible::ios11, compatible::ios12, compatible::ios13
-Author: Joe Bruce <joebruce1122@hotmail.com>
-Dev: joebruce
-Name: FakePicture(拍照替换)破解版
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/rlpzthsileo
-Sponsor: thebigboss.org <http://thebigboss.org>
-
-Package: com.lenglengyu.ios.fakegps-rootless
-Version: 3.9.15
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 10820
-Depends: firmware (>= 6.0), mobilesubstrate, com.yourepo.lly.crack-rootless (>= 3.3.4)
-Conflicts: cn.tinyapps.XGPS, cn.tinyapps.location360, app.weiphone.tinyapps.location360pro, cn.tinyapps.XGPSLite, app.weiphone.cn.tinyapps.pogo, apt.tinyapps.XGPSPro, apt.tinyapps.location360pro, me.liuming.LocationHelper, me.liuming.LocationExpert, net.85819.ios.otrlocation, com.abcydia.otrlocation
-Filename: debs/com.lenglengyu.ios.fakegps-rootless.deb
-Size: 5647476
-MD5sum: db72af1770288ea7283a8b65d32d050b
-SHA1: 3dd8dba78fb6d3a5b38839564b0e1ad29126a1aa
-SHA256: 8e5d108c1efd70c2ad5b2ea1f6bf7667412b048e221e80214878fceebae03f37
-Section: Fugu15
-Description: 定位修改大师，Fake GPS Location, 修改微信、朋友圈、微博、陌陌、Facebook、QQ空间、支付宝、Instagram等应用定位，玩游戏、企业钉钉打卡必备工具。360度全球虚拟定位到想要的任何地方。
-Tag: purpose::extension
-Author: suifeng <260298032@qq.com>
-Dev: suifeng
-Icon: file:///Applications/FakeGps.app/AppIcon29x29@2x.png
-Name: 定位修改大师破解版
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/rldwxgdssileo
-Sponsor: thebigboss.org <http://thebigboss.org>
-
-Package: com.lenglengyu.ios.fakegps-rootless
-Version: 333
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 10820
-Depends: firmware (>= 6.0), mobilesubstrate, com.yourepo.lly.crack-rootless (>= 3.3.4)
-Conflicts: cn.tinyapps.XGPS, cn.tinyapps.location360, app.weiphone.tinyapps.location360pro, cn.tinyapps.XGPSLite, app.weiphone.cn.tinyapps.pogo, apt.tinyapps.XGPSPro, apt.tinyapps.location360pro, me.liuming.LocationHelper, me.liuming.LocationExpert, net.85819.ios.otrlocation, com.abcydia.otrlocation
-Filename: debs/com.lenglengyu.ios.fakegps-rootless_333_iphoneos-arm64.deb
-Size: 3979328
-MD5sum: 1baec68a567b875e13aee1d1a066117a
-SHA1: a9c9578954eb5104370e9e32f27c7d47f603fb90
-SHA256: 9b95378afbdb709b05a06cb163cce685d1164c6480a90152882192d9d851d231
-Section: Fugu15
-Description: 定位修改大师，Fake GPS Location, 修改微信、朋友圈、微博、陌陌、Facebook、QQ空间、支付宝、Instagram等应用定位，玩游戏、企业钉钉打卡必备工具。360度全球虚拟定位到想要的任何地方。
-Tag: purpose::extension
-Author: suifeng <260298032@qq.com>
-Dev: suifeng
-Icon: file:///Applications/FakeGps.app/AppIcon29x29@2x.png
-Name: 定位修改大师破解版
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/rldwxgdssileo
-Sponsor: thebigboss.org <http://thebigboss.org>
-
 Package: com.netskao.appdata
 Version: 1.4.7
 Architecture: iphoneos-arm64
@@ -416,28 +330,5 @@ Author: Netskao <admin@initnil.com>
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wechatpurificationDp
 Dev: netskao
 Name: 微信净化
-Sponsor: thebigboss.org <http://thebigboss.org>
-
-Package: topme.ios.fakegps
-Version: 3.9.15
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 17321
-Depends: firmware (>= 6.0), mobilesubstrate
-Conflicts: cn.tinyapps.XGPS, cn.tinyapps.location360, app.weiphone.tinyapps.location360pro, cn.tinyapps.XGPSLite, app.weiphone.cn.tinyapps.pogo, apt.tinyapps.XGPSPro, apt.tinyapps.location360pro, me.liuming.LocationHelper, me.liuming.LocationExpert, net.85819.ios.otrlocation, com.abcydia.otrlocation
-Filename: debs/fakelocation_3.9.15_iphoneos-arm64.deb
-Size: 3954484
-MD5sum: 8a4e1f632f20436346d62af0b7004b91
-SHA1: b38277643ce5fb2770bc3305b5232c52cd58010b
-SHA256: 0333ec3d187a7381b9e44b5e30ef32c340ba3e722944a8b025193be052aba269
-Section: Tweaks
-Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fakelocationDp
-Description: 定位修改大师，Fake GPS Location, 360度全球虚拟定位到想要的任何地方。
-Tag: purpose::extension
-Author: suifeng <bestapps@qq.com>
-Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fakelocationDp
-Dev: suifeng
-Icon: file:///Applications/FakeGps.app/AppIcon29x29@2x.png
-Name: 定位修改大师(Fake GPS)-模拟地理位置，虚拟地图天下任我行
 Sponsor: thebigboss.org <http://thebigboss.org>
 
