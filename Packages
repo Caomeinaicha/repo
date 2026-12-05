@@ -93,21 +93,6 @@ Author: Netskao
 Name: Swiftgram Crack
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.swiftgramcrack
 
-Package: com.paopao.tabcloser
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: paopao
-Depends: mobilesubstrate
-Filename: debs/com.paopao.tabcloser_1.0.0_iphoneos-arm64.deb
-Size: 3924
-MD5sum: 53f59bba131d815402f5aa5fbff74753
-SHA1: e4c1009a4f414b848569bcddaeca5da38b458e20
-SHA256: 788365867a3a3161960e47537253c5708fe30c55eadb7dbce9dc096a938c92de
-Section: Tweaks
-Description: Add a close-tab button to the Safari toolbar
-Author: paopao
-Name: Tab Closer
-
 Package: com.xybp888.lockbutton-roothide
 Version: 0.1-2
 Architecture: iphoneos-arm64e
